@@ -2,9 +2,8 @@
 - 💼 I'm a PhD student at the Oxford Internet Institute, after formerly working as a senior analytics consultant at QuantumBlack and McKinsey.
 - :octocat: This is a new account created after my previous work where all projects were confident.
 - 👀 I’m interested in machine learning in healthcare and medicine.
-- 👀 I’m interested in improving multimodal approaches and making models "safer".
-- 🔭 I’m looking into either using interpretable imaging models or how we can make black boxes robust towards biased data (the whole fairness discussion without actually thinking about concrete groups). 
-- 💻 I'm also interested in contributing to open source 🐍 Python projects.
+- 👀 I’m interested in improving multimodal approaches, especially in healthcare
+- 🔭 I’m looking into how we can bridge the gap between research and actual deployment.
 - 📫 How to reach me: https://www.felixkrones.de
 
 <!---
