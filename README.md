@@ -1,8 +1,7 @@
 - 👋 Hi, I’m Felix
-- 💼 I'm a PhD student at the Oxford Internet Institute, after formerly working as a senior analytics consultant at QuantumBlack and McKinsey.
-- :octocat: This is a new account created after my previous work where all projects were confident.
+- 💼 I'm a PhD student at the Oxford Internet Institute and a senior consultant/data scientist at McKinsey/QuantumBlack.
 - 👀 I’m interested in machine learning in healthcare and medicine.
-- 👀 I’m interested in improving multimodal approaches, especially in healthcare
+- 👀 I’m interested in improving multimodal approaches, especially in healthcare.
 - 🔭 I’m looking into how we can bridge the gap between research and actual deployment.
 - 📫 How to reach me: https://www.linkedin.com/in/felixkrones/
 
