@@ -6,7 +6,7 @@ I am Data & AI Lead at Waterland Private Equity in Munich, where I bring data an
 
 - [ECG-Digitiser](https://github.com/felixkrones/ECG-Digitiser): Turns printed ECGs back into digital signals. Winner of the PhysioNet Challenge 2024 ([paper](https://arxiv.org/abs/2410.14185)).
 - [Apps](https://github.com/felixkrones/apps): Small, simple apps for Mac, iPad and browser, for example a piano teacher that listens while you play.
-- [felixkrones.de](https://www.felixkrones.de): My CV as a small pixel game.
+- [felixkrones.de](https://felixkrones.de): My CV as a small pixel game.
 
 **Organisations I lead on GitHub**
 
@@ -15,4 +15,4 @@ I am Data & AI Lead at Waterland Private Equity in Munich, where I bring data an
 
 **Find me**
 
-[Website](https://www.felixkrones.de) | [LinkedIn](https://www.linkedin.com/in/felixkrones/) | [Google Scholar](https://scholar.google.com/citations?user=tX8UpusAAAAJ&hl=en)
+[Website](https://felixkrones.de) | [LinkedIn](https://www.linkedin.com/in/felixkrones/) | [Google Scholar](https://scholar.google.com/citations?user=tX8UpusAAAAJ&hl=en)
