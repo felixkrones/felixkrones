@@ -1,11 +1,18 @@
-- 👋 Hi, I’m Felix
-- 💼 I'm a PhD student at the Oxford Internet Institute and a senior consultant/data scientist at McKinsey/QuantumBlack.
-- 👀 I’m interested in machine learning in healthcare and medicine.
-- 👀 I’m interested in improving multimodal approaches, especially in healthcare.
-- 🔭 I’m looking into how we can bridge the gap between research and actual deployment.
-- 📫 How to reach me: https://www.linkedin.com/in/felixkrones/
+### Hi, I'm Felix 👋
 
-<!---
-felixkrones/felixkrones is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I am Data & AI Lead at Waterland Private Equity in Munich, where I bring data and AI projects into our portfolio companies. Before that I was Engagement Manager at McKinsey and Principal Data Scientist at QuantumBlack. I hold a PhD in multimodal machine learning for healthcare from the University of Oxford.
+
+**Selected projects**
+
+- [ECG-Digitiser](https://github.com/felixkrones/ECG-Digitiser): Turns printed ECGs back into digital signals. Winner of the PhysioNet Challenge 2024 ([paper](https://arxiv.org/abs/2410.14185)).
+- [Apps](https://github.com/felixkrones/apps): Small, simple apps for Mac, iPad and browser, for example a piano teacher that listens while you play.
+- [felixkrones.de](https://www.felixkrones.de): My CV as a small pixel game.
+
+**Organisations I lead on GitHub**
+
+- [Abra Intelligence](https://github.com/abraintelligence): Contextual AI for hands-on work
+- [Cooper Turner Beck](https://github.com/Cooper-Turner-Beck) and [Chemservice](https://github.com/chemservice-group): Data and AI for two Waterland portfolio companies
+
+**Find me**
+
+[Website](https://www.felixkrones.de) | [LinkedIn](https://www.linkedin.com/in/felixkrones/) | [Google Scholar](https://scholar.google.com/citations?user=tX8UpusAAAAJ&hl=en)
